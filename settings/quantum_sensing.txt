@@ -20,7 +20,7 @@ parts = Lasers, vapour cells, diamond and detectors used inside the above
 rounds = quantum sensing raises seed OR series A OR series B
 india = QuBeats, Nostradamus Technologies, AugSense, PrenishQ, QuPrayog, National Quantum Mission sensing startups
 tenders = DRDO TDF quantum sensor, iDEX ADITI quantum, Indian Navy quantum
-papers = magnetic navigation flight trial, portable atomic clock, Rydberg receiver
+papers = magnetic navigation flight trial, gravity navigation, quantum gravimeter, sea trial, portable atomic clock, Rydberg receiver
 exits = acquires quantum sensing company
 
 [conclusions]

@@ -13,7 +13,7 @@ Instructions for Claude to update one sector alone, from start to finish. This f
 | **3** | Use cases, each searched by name, Indian companies first |
 | **4** | Challenges to every conclusion, then the draft report |
 
-- Each pass may use **up to 18 lookups**. The whole run may use at most 60, so keep at least 12 for pass 4. A lookup is one search or one page request, including one that fails.
+- Each pass may use **up to 18 lookups**. The whole run may use at most 72. A lookup is one search or one page request, including one that fails.
 - After each pass, save progress (Step 5) and **stop**. Start the next pass only when the owner says "continue".
 - **The run is incomplete until all four passes are done.** Say so, and name the passes left, in every message and at the top of the progress file until then.
 - If a pass runs out of lookups, list what it did not reach. Do not carry it silently into the next pass.
