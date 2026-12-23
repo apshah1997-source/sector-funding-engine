@@ -4,9 +4,9 @@
 
 | Company | Fits | Doesn't fit | Can't tell | Must-pass points failed | Saved verdict |  |
 |---|---|---|---|---|---|---|
-| QuBeats | 3 | 0 | 3 | - | none yet |  |
-| AugSense | 1 | 0 | 5 | - | none yet |  |
-| PrenishQ | 2 | 0 | 4 | - | none yet |  |
+| QuBeats | 3 | 0 | 3 | - | ignore |  |
+| AugSense | 2 | 0 | 4 | - | watch |  |
+| PrenishQ | 2 | 0 | 4 | - | chase |  |
 | QuPrayog | 1 | 0 | 5 | - | none yet |  |
 | Q-CTRL | 4 | 2 | 0 | L3, L5 | none yet |  |
 | Infleqtion | 4 | 2 | 0 | L3, L5 | none yet |  |
@@ -27,9 +27,9 @@
 | Point | Mark | Why | Source |
 |---|---|---|---|
 | L1: Unique advantage in serving global demand | can't tell | No comparison with ordinary radar found | https://businessreviewlive.com/augsenselab-raises-0-5-mn-in-pre-seed-funding-to-boost-remote-sensing-technology/ |
-| L2: In a hard-technology area the firm has named (quantum is one) | can't tell | Calls itself quantum sensing, but the page does not say which part is quantum | https://businessreviewlive.com/augsenselab-raises-0-5-mn-in-pre-seed-funding-to-boost-remote-sensing-technology/ |
+| L2: In a hard-technology area the firm has named (quantum is one) | fits | Developing a Rydberg-atom radio receiver; quantum is one of the named areas | https://www.augsenselab.com/about |
 | L3: Built in India for the world | can't tell | No export evidence found | https://businessreviewlive.com/augsenselab-raises-0-5-mn-in-pre-seed-funding-to-boost-remote-sensing-technology/ |
-| L4: Team shows it can raise money and win customers for unproven technology | can't tell | One industrial investor and one state pilot; revenue is INR 1.3 lakh and fell 57% | https://www.thecompanycheck.com/company/b/augsenselab/79jz3cg10lflsn7s1 |
+| L4: Team shows it can raise money and win customers for unproven technology | can't tell | One industrial investor, an iDEX agreement and one state pilot; revenue is INR 1.3 lakh and fell 57% | https://www.thecompanycheck.com/company/b/augsenselab/79jz3cg10lflsn7s1 |
 | L5: Early entry. The one confirmed example is leading a seed round | fits | Pre-seed or seed | https://businessreviewlive.com/augsenselab-raises-0-5-mn-in-pre-seed-funding-to-boost-remote-sensing-technology/ |
 | L6: Very large result if it works | can't tell | Too early to judge from public facts | https://businessreviewlive.com/augsenselab-raises-0-5-mn-in-pre-seed-funding-to-boost-remote-sensing-technology/ |
 

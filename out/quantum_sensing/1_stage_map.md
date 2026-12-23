@@ -3,7 +3,7 @@
 | Stage | Rounds | Grants | Tenders | Papers | Launches, licences | Exits | Equity added up | Not added up |
 |---|---|---|---|---|---|---|---|---|
 | lab | 0 | 4 | 1 | 4 | 4 | 0 | - | - |
-| pre-seed | 0 | 0 | 0 | 0 | 0 | 0 | - | - |
+| pre-seed | 0 | 0 | 1 | 0 | 1 | 0 | - | - |
 | seed | 4 | 0 | 2 | 0 | 1 | 0 | USD 9M | Deteqt: AUD 5M or USD 5M (conflict) |
 | series A | 3 | 0 | 0 | 0 | 0 | 0 | USD 21.9M | - |
 | series B | 4 | 0 | 0 | 1 | 0 | 0 | USD 123M | - |
@@ -20,7 +20,7 @@ Rounds before 2025-01 or undated, left out: Q-CTRL series B (no date), Infleqtio
 | Stage | Rounds | Grants | Tenders | Papers | Launches, licences | Exits | Equity added up | Not added up |
 |---|---|---|---|---|---|---|---|---|
 | lab | 0 | 4 | 1 | 4 | 4 | 0 | - | - |
-| pre-seed | 0 | 0 | 0 | 0 | 0 | 0 | - | - |
+| pre-seed | 0 | 0 | 1 | 0 | 1 | 0 | - | - |
 | seed | 4 | 0 | 2 | 0 | 1 | 0 | USD 9M | Deteqt: AUD 5M or USD 5M (conflict) |
 | series A | 2 | 0 | 0 | 0 | 0 | 0 | USD 21.9M | - |
 | series B | 2 | 0 | 0 | 1 | 0 | 0 | USD 38M | - |
@@ -37,7 +37,7 @@ Rounds before 2025-01 or undated, left out: Q-CTRL series B (no date), Infleqtio
 | Stage | Rounds | Grants | Tenders | Papers | Launches, licences | Exits | Equity added up | Not added up |
 |---|---|---|---|---|---|---|---|---|
 | lab | 0 | 4 | 1 | 4 | 4 | 0 | - | - |
-| pre-seed | 0 | 0 | 0 | 0 | 0 | 0 | - | - |
+| pre-seed | 0 | 0 | 1 | 0 | 1 | 0 | - | - |
 | seed | 4 | 0 | 2 | 0 | 1 | 0 | USD 9M | Deteqt: AUD 5M or USD 5M (conflict) |
 | series A | 2 | 0 | 0 | 0 | 0 | 0 | USD 21.9M | - |
 | series B | 2 | 0 | 0 | 0 | 0 | 0 | USD 38M | - |

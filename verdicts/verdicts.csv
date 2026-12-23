@@ -1,1 +1,4 @@
 date,sector,company,verdict,reason
+2026-12-23,quantum_sensing,QuBeats,ignore,"Already raised about $15M and may have done a Series A. Strongest Indian evidence here, but looking for earlier entry. Revisit if an independent sea trial is published."
+2026-12-23,quantum_sensing,PrenishQ,chase,"Has a working laser, a co-founder with a cold-atom physics background and National Quantum Mission support, in a field where India still relies on imports. Main risk: newer sensor designs may not need a blue laser."
+2026-12-23,quantum_sensing,AugSense,watch,Has a relevant industrial investor and an iDEX development agreement for the Indian Air Force. Would change on a published test result.

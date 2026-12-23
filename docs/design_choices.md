@@ -23,6 +23,6 @@
 ## Mistakes found and fixed
 - **One company hid inside a total.** Timing looked like the best-funded use case until the deals were listed one by one. CQMTEK was at least $85M of $102M+. The stage map now repeats itself without named companies.
 - **Search extracts were trusted too early.** Opening every page showed that an Indian clock startup had been missed, and that PrenishQ's named "users" were only intended ones. Marks can no longer rest on an unopened page.
-- **"Not published" was claimed too soon.** PrenishQ's specifications were on its own product pages, not in the news coverage. Those pages are now checked first.
+- **"Not published" was claimed too soon.** PrenishQ's specifications were on its own product pages, not in the news coverage. The same mistake was made with AugSense, whose own site names a Rydberg receiver as its quantum part. Company pages are now checked first.
 - **The settings reader changed `C1` to `c1`,** so nothing matched. Small tests passed; running the real data showed it. A test now runs the real data.
 - **The first stage map added 2018 rounds to 2026 rounds.** The map now starts from a date in the settings file.

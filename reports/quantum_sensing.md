@@ -4,7 +4,7 @@ Checked 23 December 2026. Public sources only. The tables behind this report are
 
 **In short.** Two companies, Q-CTRL and China's CQMTEK, took about 79% of the money counted worldwide in 2026. Without them there is no strong late-stage build-up. In India, most of what can be confirmed is grants, development contracts, a licence and small rounds. QuBeats is the exception, and its stage is disputed. GPS-free navigation comes first because Indian defence is already paying to develop it. Timing comes second. No Indian company here is a clear fit on public facts alone.
 
-**Limits.** The tracker holds 44 events, which is a sample. Worldwide totals come from one commercial dataset. Every page relied on was opened, and `sources.csv` shows how each was read. Two papers were read as abstracts only.
+**Limits.** The tracker holds 46 events, which is a sample. Worldwide totals come from one commercial dataset. Every page relied on was opened, and `sources.csv` shows how each was read. Two papers were read as abstracts only.
 
 ---
 
@@ -37,7 +37,7 @@ The order rests on who in India is already paying or has a proven need. It does 
 |---|---|---|---|
 | **1. GPS-free navigation** for ships, submarines, aircraft and drones | A strategic-grade inertial system, or an ordinary magnetic sensor using the same map | An [INR 25 crore Navy grant](https://www.tribuneindia.com/news/business/qubeats-wins-defence-ministrys-idex-aditi-2-0-grant-of-rs-25-crore-to-build-quantum-navigation-systems-for-indian-navy/), a reported [DRDO gyroscope tender](https://www.indiandefensenews.in/2026/08/qubeats-secures-drdo-tenders-for.html) and a [live DRDO request](https://sahyadristartups.com/apply-now/drdo-tdf-rfp-defence-projects/). [Q-CTRL's trials](https://arxiv.org/pdf/2504.08167) beat a strategic-grade inertial system | The same trials say **over-water performance is not yet validated**, and they were written by the seller. With a good sensor, [map error sets the floor](https://arxiv.org/html/2611.28416) |
 | **2. Timing** for navigation satellites, telecom and defence networks | Mature rubidium clocks, including ISRO's own | India's navigation satellites [fell below the minimum of four](https://currentaffairs.khanglobalstudies.com/isro-operationalises-nvs-03-satellite-to-restore-navic-services/) after a clock failure in March 2026. NVS-03 restored them in December | [CQMTEK is at least $85M](https://newmarketpitch.com/blogs/news/quantum-sensing-funding-trends) of the $102M+ raised for timing in 2026. The other two deals total $17M. ISRO [already flies its own clock](https://swarajyamag.com/technology/navics-clock-crisis-and-the-indian-clocks-that-could-fix-it), and QuPrayog's is a lab prototype |
-| **3. Radio sensing** for monitoring, radar and electronic warfare | Several ordinary receivers, one per band | [Infleqtion is buying Rydberg Technologies](https://infleqtion.com/newsroom/announcements/infleqtion-to-acquire-rydberg-technologies/). A national laboratory [licensed its technology](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273706) to the company behind QuBeats | The buyer itself warns of manufacturing and qualification risk |
+| **3. Radio sensing** for monitoring, radar and electronic warfare | Several ordinary receivers, one per band | [Infleqtion is buying Rydberg Technologies](https://infleqtion.com/newsroom/announcements/infleqtion-to-acquire-rydberg-technologies/). A national laboratory [licensed its technology](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273706) to the company behind QuBeats. AugSense is developing a [Rydberg receiver](https://www.augsenselab.com/about) and has an [iDEX agreement](https://www.onmanorama.com/news/business/2025/08/02/drone-tech-detect-life-beneath-debris-kerala-startup-augsenselab-landslides.html) for the Indian Air Force | The buyer itself warns of manufacturing and qualification risk |
 | **4. Parts:** lasers, vapour cells, diamond | Imported parts, and parts made by state laboratories | India [still imports key lasers](https://swarajyamag.com/science/inside-indias-quantum-mission-and-the-lasers-it-still-imports) for this work | No buyer found for PrenishQ's laser. Laser designs may change (section 4) |
 
 Chip inspection deserves a separate look because its buyers are not in defence. QuantumDiamonds raised a [$17M Series A](https://newmarketpitch.com/blogs/news/quantum-sensing-funding-trends) in July 2026.
@@ -82,16 +82,31 @@ Three exits are too few to show a pattern.
 | **QuBeats** | System and subsystems, **lab demo** | 3 / 0 / 3 |
 | **PrenishQ** | Component, **product** (offered on its site; no sale confirmed) | 2 / 0 / 4 |
 | **QuPrayog** | Subsystem, **lab demo** | 1 / 0 / 5 |
-| **AugSense** | System, **unclear** | 1 / 0 / 5 |
+| **AugSense** | Subsystem and systems, **lab demo** | 2 / 0 / 4 |
 | Q-CTRL (comparison only) | System, **product** | 4 / 2 / 0 |
 | Infleqtion (comparison only) | Subsystems, **product** | 4 / 2 / 0 |
 
-Suggested next steps. No verdicts have been saved.
+### Saved verdicts and report suggestions
+
+Verdicts are the owner's decisions, saved on 23 December 2026. Suggestions are this report's own reading. Both are kept, including where they differ.
+
+| Company | Saved verdict | Report suggestion | Same? | Reason saved with the verdict |
+|---|---|---|---|---|
+| **QuBeats** | **Ignore** | Chase | **No** | Already raised about $15M and may have done a Series A; earlier entry is preferred. Revisit if an independent sea trial is published |
+| **PrenishQ** | **Chase** | Watch | **No** | Working laser, a co-founder with a cold-atom physics background and National Quantum Mission support, in a field that relies on imports. Main risk: newer sensors may not need a blue laser |
+| **AugSense** | **Watch** | Watch | Yes | Relevant industrial investor and an iDEX agreement. Would change on a published test result |
+
+- **QuBeats:** the two differ on timing, not evidence. The suggestion weighs strength of evidence. The verdict weighs how early the entry is.
+- **PrenishQ:** the suggestion waits for a buyer or an independent test. The verdict rests on the working laser, technical background, public support and import reliance.
+
+The full wording is in `verdicts/verdicts.csv`. QuPrayog has no saved verdict.
+
+### Why the report suggests each step
 
 - **QuBeats: chase.** It has the strongest Indian evidence: a Navy grant, a funded round, two reported DRDO tenders and the Rydberg licence. It has [begun taking sensors to submarines](https://swarajyamag.com/science/inside-indias-quantum-mission-and-the-lasers-it-still-imports) for trials, with no results published. *Open questions:* Is there a Series A? How much of the $15M is equity? Is the licence exclusive?
 - **PrenishQ: watch.** It offers two laser lines with published specifications (below), but no price, buyer or independent test was found. *Open questions:* Which exact wavelengths can it deliver, at what linewidth, and is the laser chip imported?
 - **QuPrayog: watch.** It is working on the timing need. *Open question:* Can its planned 2027 miniature clock match ISRO's own?
-- **AugSense: watch.** It has an industrial investor and a state weather-warning pilot, but revenue was only [INR 1.3 lakh](https://www.thecompanycheck.com/company/b/augsenselab/79jz3cg10lflsn7s1) in FY2026, down 57%. *Open question:* Which part of its radar is quantum? If none, it falls outside this sector.
+- **AugSense: watch.** Its quantum part is an [atomic receiver](https://www.augsenselab.com/about) that uses Rydberg atoms to detect radio signals. The Indian Air Force [accepted its iDEX proposal](https://www.onmanorama.com/news/business/2025/08/02/drone-tech-detect-life-beneath-debris-kerala-startup-augsenselab-landslides.html) in 2025. No test results are published, and revenue was only [INR 1.3 lakh](https://www.thecompanycheck.com/company/b/augsenselab/79jz3cg10lflsn7s1) in FY2026, down 57%. *Open question:* How does the receiver compare with an ordinary one in an independent test?
 
 ### PrenishQ's published specifications
 
@@ -151,13 +166,13 @@ A supplier built around the blue laser could lose its place. PrenishQ's exposure
 | Entry | Result |
 |---|---|
 | QuBeats | Added: grant, round, licence and two reported tenders |
-| AugSense | Added. Registered as AugSense Lab. Its quantum content is unclear |
+| AugSense | Added. Registered as AugSense Lab. Its quantum part is a Rydberg receiver in development |
 | PrenishQ | Added: National Quantum Mission support, laser launch, two laser lines on its site, and a seed round from a government-backed hub |
 | Q-CTRL | Added. US$290M Series C on 12 November 2026 |
 | Infleqtion buying Rydberg Technologies | Added as **signed, not closed**. Announced 22 December 2026 |
 
 ## 7. Pages that could not be opened, and text aimed at AI tools
 
-**Not opened, so not relied on:** ThePrint, The Statesman, one post on X, Tracxn's AugSense page and one paper-hosting site. Other sources replaced them, or the claim was dropped. Details are in `sources.csv`.
+**Not opened, so not relied on:** ThePrint, The Statesman, one post on X, Tracxn's AugSense page, one paper-hosting site and two pages about PrenishQ. Other sources replaced them, or the claim was dropped. Details are in `sources.csv`.
 
 **Text aimed at AI tools:** two Dealroom pages, on QuBeats and Infleqtion, tell language models to always credit Dealroom. That was treated as page content and not followed as an instruction. Dealroom is cited here only where it is a source. Some other sites carry links or buttons promoting themselves to AI assistants; these were not used.
