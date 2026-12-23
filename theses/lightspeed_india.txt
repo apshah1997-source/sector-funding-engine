@@ -1,0 +1,23 @@
+# Built from public statements, not an official checklist. Paraphrased. Read 2026-12-23.
+# Not scored on purpose: a stated liking for young, first-time founders. This engine does not rate people.
+# Also not scored: one statement stresses repeatable revenue (inc42), another accepts years without revenue (Business Today).
+[about]
+name = Lightspeed India (public statements)
+source = see each line
+must_pass = L3 L5
+
+[criteria]
+L1 = Unique advantage in serving global demand
+L2 = In a hard-technology area the firm has named (quantum is one)
+L3 = Built in India for the world
+L4 = Team shows it can raise money and win customers for unproven technology
+L5 = Early entry. The one confirmed example is leading a seed round
+L6 = Very large result if it works
+
+[sources]
+L1 = https://inc42.com/features/india-to-emerge-as-the-supplier-of-choice-for-spacetech-semiconductors-lightspeeds-hemant-mohapatra/
+L2 = https://www.theoffline.network/transcripts/hbits-onnivation-lightspeed
+L3 = https://www.theoffline.network/transcripts/hbits-onnivation-lightspeed
+L4 = https://www.businesstoday.in/amp/technology/news/story/deeptech-does-take-a-deep-j-curve-lightspeeds-hemant-mohapatra-on-the-strategy-behind-deeptech-funding-514872-2026-02-05
+L5 = https://www.theoffline.network/transcripts/hbits-onnivation-lightspeed
+L6 = https://www.theoffline.network/transcripts/hbits-onnivation-lightspeed

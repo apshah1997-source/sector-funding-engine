@@ -1,0 +1,20 @@
+# DRAFT. Not run.
+[sector]
+name = Defence subsystems
+approved_to_run = no
+map_rounds_from = 2025-01
+theses = lightspeed_india
+definition = Parts and units that go inside a defence platform (seekers, actuators, radios, power, sensors). Complete platforms are tracked only as buyers.
+
+[use_cases]
+seeing = Sensors, seekers and electro-optics
+moving = Motors, actuators and propulsion parts
+talking = Radios, antennas and data links
+powering = Batteries, power electronics and thermal parts
+
+[search_terms]
+rounds = India defence subsystem startup raises
+tenders = iDEX, ADITI, DRDO TDF, Ministry of Defence contract
+exits = acquires defence electronics India
+
+[conclusions]

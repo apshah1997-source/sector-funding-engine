@@ -1,0 +1,20 @@
+# DRAFT. Not run.
+[sector]
+name = Semiconductors
+approved_to_run = no
+map_rounds_from = 2025-01
+theses = lightspeed_india
+definition = Chip design, design tools, packaging, test, materials and fab equipment. Electronics assembly is out.
+
+[use_cases]
+power = Power conversion chips and modules
+compute = Processors and accelerators
+radio = RF and communication chips
+making = Packaging, test, materials and equipment
+
+[search_terms]
+rounds = India semiconductor startup raises
+tenders = India Semiconductor Mission, Design Linked Incentive
+exits = acquires chip design company India
+
+[conclusions]
