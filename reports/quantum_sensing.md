@@ -4,7 +4,7 @@ Checked 23 December 2026, and updated the same day after a second run. Public so
 
 **In short.** Two companies, Q-CTRL and China's CQMTEK, took about 79% of the money counted worldwide in 2026. Without them there is no strong late-stage build-up. In India, most of what can be confirmed is grants, development contracts, a licence and small rounds. QuBeats is the exception, and its stage is disputed. GPS-free navigation comes first because Indian defence is already paying to develop it. Timing comes second. No Indian company here is a clear fit on public facts alone.
 
-**Limits.** The tracker holds 51 events, which is a sample. Worldwide totals come from one commercial dataset. Every page relied on was opened, and `sources.csv` shows how each was read. Three papers were read as abstracts only. Pages added in the second run were read through a tool that extracts facts, not word for word.
+**Limits.** The tracker holds 51 events, which is a sample. Worldwide totals come from one commercial dataset. Every page relied on was opened, but most were read by a page tool that returns extracted facts, not the full text. A detail or caveat on those pages may have been missed. Three papers were read as abstracts only. `sources.csv` shows how each page was read.
 
 ---
 
@@ -97,7 +97,7 @@ Verdicts are the owner's decisions, saved on 23 December 2026. Suggestions are t
 | **PrenishQ** | **Chase** | Watch | **No** | Working laser, a co-founder with a cold-atom physics background and National Quantum Mission support, in a field that relies on imports. Main risk: newer sensors may not need a blue laser |
 | **AugSense** | **Watch** | Watch | Yes | Relevant industrial investor and an iDEX agreement. Would change on a published test result |
 
-- **QuBeats:** the two differ on timing, not evidence. The suggestion weighs strength of evidence. The verdict weighs how early the entry is.
+- **QuBeats:** the two differ on timing, not evidence. The suggestion weighs strength of evidence. The verdict weighs how early the entry is. Its revisit condition means a trial of QuBeats' own system, so Q-CTRL's sea trial does not meet it.
 - **PrenishQ:** the suggestion waits for a buyer or an independent test. The verdict rests on the working laser, technical background, public support and import reliance.
 
 The full wording is in `verdicts/verdicts.csv`. QuPrayog and QDiaM Technologies have no saved verdict.
@@ -126,6 +126,8 @@ All figures are the company's own.
 ---
 
 ## 4. What could prove this wrong
+
+**Not retested in the second run:** that two companies dominate 2026 money (C1), and that the sector is consistent with Lightspeed India's statements (C6). Both stand as first checked. The exits conclusion (C4) and the Indian demand conclusion (C3) each got one new search.
 
 | Conclusion | Strongest point against it | Where that leaves it |
 |---|---|---|

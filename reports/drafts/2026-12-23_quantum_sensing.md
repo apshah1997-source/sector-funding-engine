@@ -13,7 +13,7 @@ Because the last report is from the same day, these are mostly gaps in it, not n
 | Change | Why it matters |
 |---|---|
 | **Q-CTRL navigated at sea without satellites.** [Its paper](https://arxiv.org/pdf/2608.25563) gives a typical error of 0.27 nautical miles over about 9 hours, against 2.42 for the ordinary inertial system alone | Answers part of the strongest point against navigation |
-| **Two more navigation trials added.** A [UK cold-atom system](https://smartmaritimenetwork.com/2026/01/05/quantum-navigation-sea-trials-conducted-in-the-uk/) on a working ship, and [SandboxAQ's magnetic system](https://news.northropgrumman.com/autonomous-systems/northrop-grumman-lumberjack-quantum-enabled-flight-capabilities-advance-warfighter-missions) on a drone, said to work over open water | Neither gives an accuracy figure, so neither settles anything |
+| **Two more navigation trials added.** A [UK cold-atom system](https://smartmaritimenetwork.com/2026/01/05/quantum-navigation-sea-trials-conducted-in-the-uk/) on a working ship, and [SandboxAQ's magnetic system](https://news.northropgrumman.com/autonomous-systems/northrop-grumman-lumberjack-quantum-enabled-flight-capabilities-advance-warfighter-missions) on a drone, said to work over open water | Neither gives an accuracy figure, so neither settles anything. The UK team's [paper](https://strathprints.strath.ac.uk/96929/1/Webber-Date-etal-2026-A-quantum-classical-cold-atom-system-for-inertial-navigation.pdf) says its complete navigation system could not be tested |
 | **A new Indian company: QDiaM Technologies.** An IISER Bhopal spin-off making [diamond-based sensors](https://qdiamtech.com/), including one for steel inspection | First Indian entry under inspection |
 | **A second source dates QuBeats' $15M to April.** A [year-end review](https://analyticsindiamag.com/deep-tech/where-indias-deep-tech-money-went-in-2026) lists one raise, in April, and no later round | Leans against a separate October Series A, but does not rule it out |
 | **QuPrayog's clock now has published figures** | See section 4 |
@@ -85,11 +85,17 @@ All seven earlier conflicts remain. The engine checks only stage, date, amount a
 
 ## 7. Pages that could not be opened, and text aimed at AI tools
 
-- **Not opened:** Tracxn's PrenishQ page returned an error. Its search extract shows $223K raised in total and a seed round in **October 2025**. The current data has **October 2026**, from another Tracxn page. This is a lead only, and no row was changed.
-- **Seen only as a search extract, not used:** a March 2026 DRDO request for information on quantum sensors for guided weapons (reported by idrw.org), which may be the forerunner of the live request.
+- **Not opened:** Tracxn's PrenishQ page returned an error.
 - **Text aimed at AI tools:** none found on the pages opened this run.
 
-## 8. Proposed changes
+## 8. Unconfirmed leads
+
+Seen only in search results. The pages were not opened and no row rests on them.
+
+- **PrenishQ's seed date.** Tracxn's company page shows $223K raised in total and a seed round in **October 2025**. The current data has **October 2026**, from another Tracxn page.
+- **An earlier DRDO request.** idrw.org reports a March 2026 request for information on quantum sensors for guided weapons, which may be the forerunner of the live request.
+
+## 9. Proposed changes
 
 Nothing below has been applied.
 

@@ -12,7 +12,7 @@ Quantum sensing has been run in full. Defence subsystems and semiconductors have
 
 ## What it is and isn't
 - A person, or an AI assistant following `agent/weekly_run.md`, does the research and enters the rows.
-- `engine.py` checks those rows. It merges reports of the same event, rejects rows without a source, flags conflicts and builds the tables.
+- `engine.py` checks those rows. It merges reports of the same event, rejects rows without a source (or, for a search that found nothing, without its search terms), flags conflicts and builds the tables.
 - The script does not search the web, judge companies, schedule anything or publish anything.
 - It cannot tell whether a source is true. It checks that one is given and that the page was recorded as opened.
 
@@ -47,6 +47,7 @@ python3 engine.py run quantum_sensing --private ../some_folder
 | `data/<sector>/challenges.csv` | What would prove each conclusion wrong, and what was found |
 | `verdicts/verdicts.csv` | Chase, watch or ignore decisions, with reasons. Read first on every run |
 | `out/<sector>/` | Made by the script, so edits there are lost. `events_clean.csv` has one row per event |
+| `runs/<date>.md` | Progress of each run, saved after every pass. Made by the first run that uses it |
 | `reports/` | Written from the tables. New drafts go in `reports/drafts/` |
 | `docs/design_choices.md` | Why it is built this way |
 

@@ -17,6 +17,8 @@
 | **Unapproved sectors refuse to run** | It enforces a review step between sectors | One extra edit before each new sector |
 | **The map is repeated without the biggest companies** | A total can hide one company | More tables to read |
 | **Marks and challenges need an opened page** | Search extracts can mislead | Some useful sources are left out because they block reading |
+| **A search that found nothing may cite its search terms** | Linking an unrelated page would look like proof that nothing exists | It shows what was searched, not that nothing exists |
+| **A run is split into four passes** | One long run left some conclusions untested | The owner has to say "continue" three times |
 | **A private thesis lives outside the repository** | It cannot be uploaded by accident | One extra option to remember |
 | **CSV and text files, no database or packages** | Opens in Excel, and every change shows up in GitHub | Would get awkward beyond a few thousand rows |
 

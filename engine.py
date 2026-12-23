@@ -8,15 +8,15 @@
 --private adds a thesis and marks kept in a folder outside this repository
 (theses/*.txt and data/<sector>/matches.csv) and writes that table back to that folder only.
 """
-import configparser, csv, sys
+import configparser, csv, re, sys
 from collections import defaultdict
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent
-STAGES = ["lab", "pre-seed", "seed", "series A", "series B", "series C+", "exit or listed", "unclear"]
-TYPES = {"round", "grant", "tender", "paper", "acquisition", "listing", "launch", "licence"}
+STAGES = ["lab", "pre-seed", "seed", "series A", "series B", "series C+", "exit or listed", "not raising", "unclear"]
+TYPES = {"round", "grant", "tender", "paper", "trial", "acquisition", "listing", "launch", "licence"}
 MATURITY = {"lab demo", "product", "deployed", "unclear"}
 LEVELS = {"system", "subsystem", "component", "material", "unclear"}
 COVERS = {"equity", "grant", "contract", "mixed", ""}
@@ -101,6 +101,8 @@ def check_event(r, use_cases=None):
             return f"bad {field}: {r[field]!r}"
     if not r["event_id"] or not r["company"] or not r["use_case"]:
         return "event_id, company and use_case are required"
+    if r["event_type"] == "trial" and not re.search(r"published:? (\d{4}|not stated)", r["note"], re.I):
+        return "a trial is dated by the trial, so its note must give the publication date"
     if use_cases and r["use_case"] not in use_cases:
         return f"use_case not in settings: {r['use_case']!r}"
     if r["amount"]:
@@ -184,11 +186,11 @@ def stage_map(events, since=""):
                 totals[e["currency"]] += float(e["amount"])
             elif e["amount"]:
                 aside.append(f"{e['company']}: {money(e['amount'], e['currency'])} (equity and grant mixed)")
-        rows.append([s, n("round"), n("grant"), n("tender"), n("paper"), n("launch", "licence"), n("acquisition", "listing"),
+        rows.append([s, n("round"), n("grant"), n("tender"), n("paper"), n("trial"), n("launch", "licence"), n("acquisition", "listing"),
                      "; ".join(money(v, c) for c, v in totals.items()) or "-", "; ".join(aside) or "-"])
     clash = [f"{e['company']} ({e['stage'].replace(' | ', ' or ')}; {e['amount'].replace(' | ', ' or ') if 'amount' in e['conflicts'] else money(e['amount'], e['currency'])}, {e['amount_covers']})"
              for e in events if "stage" in e["conflicts"]]
-    text = table(["Stage", "Rounds", "Grants", "Tenders", "Papers", "Launches, licences", "Exits", "Equity added up", "Not added up"], rows)
+    text = table(["Stage", "Rounds", "Grants", "Tenders", "Papers", "Trials", "Launches, licences", "Exits", "Equity added up", "Not added up"], rows)
     if clash:
         text += "\nStage itself is in conflict, so not placed above: " + ", ".join(clash) + "\n"
     if left_out:
@@ -244,12 +246,23 @@ def match_table(rows, theses, verdicts):
 
 
 # ---------- 3. challenger ----------
+def challenge_problem(r, opened):
+    """A search that found nothing has no page to cite, so its search terms are accepted instead."""
+    if r["effect"] == "not found" and not r["source_url"]:
+        return "" if r.get("search_terms") else "not found needs a source or the search terms used"
+    return source_problem(r["source_url"]) or (
+        "rests on a page that was not opened" if unopened(r["source_url"], opened) else "")
+
+def challenge_source(r):
+    terms = f"Searched: {r['search_terms']}" if r.get("search_terms") else ""
+    return " ; ".join(filter(None, [r["source_url"], terms]))
+
 def challenge_table(rows, conclusions):
     untested = [f"{k}: {v}" for k, v in conclusions.items() if k not in {r["conclusion"] for r in rows}]
     text = ""
     for k, v in conclusions.items():
-        text += f"## {k}. {v}\n\n" + table(["What would prove it wrong", "What was found", "Effect", "Source"],
-            [[r["would_disprove"], r["found"], r["effect"], r["source_url"]] for r in rows if r["conclusion"] == k]) + "\n"
+        text += f"## {k}. {v}\n\n" + table(["What would prove it wrong", "What was found", "Effect", "Source or search"],
+            [[r["would_disprove"], r["found"], r["effect"], challenge_source(r)] for r in rows if r["conclusion"] == k]) + "\n"
     if untested:
         text += "NOT YET CHALLENGED: " + "; ".join(untested) + "\n"
     return text, untested
@@ -286,10 +299,10 @@ def run(sector, private=None):
     for name in ("exits", "matches", "challenges"):
         checked[name] = []
         for r in read_csv(data / f"{name}.csv"):
-            why = source_problem(r["source_url"])
+            why = challenge_problem(r, opened) if name == "challenges" else source_problem(r["source_url"])
             if name == "matches" and r["mark"] not in MARKS:
                 why = why or "bad mark"
-            if name != "exits" and unopened(r["source_url"], opened):
+            if name == "matches" and unopened(r["source_url"], opened):
                 why = why or "rests on a page that was not opened"
             if why:
                 bad += 1

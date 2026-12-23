@@ -126,5 +126,44 @@ class Challenger(unittest.TestCase):
     def test_unchallenged_conclusion_is_reported(self):
         self.assertEqual(e.challenge_table([], {"C1": "claim"})[1], ["C1: claim"])
 
+class Trials(unittest.TestCase):
+    trial = dict(event_type="trial", date="2026-03", amount="", currency="", amount_covers="")
+    def test_needs_the_publication_date_in_its_note(self):
+        self.assertEqual(len(e.clean_events([row(**self.trial, note="At sea")])[2]), 1)
+        for note in ("Published 2026-08-27. At sea", "Published: not stated"):
+            self.assertEqual(e.clean_events([row(**self.trial, note=note)])[2], [], note)
+    def test_has_its_own_column_in_the_map(self):
+        lines = e.stage_map(e.clean_events([row(**self.trial, note="Published 2026-08")])[0]).splitlines()
+        at = [c.strip() for c in lines[0].split("|")].index("Trials")
+        seed = [l for l in lines if l.startswith("| seed")][0]
+        self.assertEqual(seed.split("|")[at].strip(), "1")
+
+class NotRaising(unittest.TestCase):
+    def test_stage_is_accepted_and_shown(self):
+        events, _, rejected, _ = e.clean_events([row(stage="not raising", event_type="launch", amount="")])
+        self.assertEqual(rejected, [])
+        self.assertIn("| not raising | 0 | 0 | 0 | 0 | 0 | 1 |", e.stage_map(events))
+
+class NotFound(unittest.TestCase):
+    known = {"https://a.com/1": "read by page tool"}
+    def challenge(self, **k):
+        return dict(dict(conclusion="C1", would_disprove="x", found="None", effect="not found", source_url="", search_terms="quantum order"), **k)
+    def test_search_terms_can_replace_a_link(self):
+        self.assertEqual(e.challenge_problem(self.challenge(), self.known), "")
+        self.assertIn("Searched: quantum order", e.challenge_table([self.challenge()], {"C1": "claim"})[0])
+    def test_neither_link_nor_terms_is_rejected(self):
+        self.assertTrue(e.challenge_problem(self.challenge(search_terms=""), self.known))
+    def test_other_effects_still_need_a_link(self):
+        for effect in ("supports", "weakens", "breaks"):
+            self.assertTrue(e.challenge_problem(self.challenge(effect=effect), self.known), effect)
+    def test_a_link_that_is_given_is_still_checked(self):
+        self.assertEqual(e.challenge_problem(self.challenge(source_url="https://a.com/1"), self.known), "")
+        self.assertTrue(e.challenge_problem(self.challenge(source_url="https://b.com/1"), self.known))
+        self.assertTrue(e.challenge_problem(self.challenge(source_url="n/a"), self.known))
+    def test_real_data_has_no_rejected_rows(self):
+        with contextlib.redirect_stdout(io.StringIO()) as printed:
+            e.run("quantum_sensing")
+        self.assertIn(" 0 rows rejected", printed.getvalue())
+
 if __name__ == "__main__":
     unittest.main()
