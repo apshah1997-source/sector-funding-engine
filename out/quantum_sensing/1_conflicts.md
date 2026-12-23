@@ -14,7 +14,7 @@
 | AugSense | date | 2025-01 | https://www.thecompanycheck.com/company/b/augsenselab/79jz3cg10lflsn7s1 |
 | Q-CTRL | maturity | product | https://siliconangle.com/2026/11/12/quantum-sensor-and-software-maker-q-ctrl-raises-290m-in-funding/ |
 | Q-CTRL | maturity | deployed | https://www.unite.ai/q-ctrl-raises-290m-series-c-to-scale-ai-driven-quantum-software/ |
-| Deteqt | amount | AUD 5M | https://www.tamradar.com/funding-rounds/deteqt-seed-5m |
+| Deteqt | amount | AUD 5M | https://www.tamradar.com/funding-rounds/deteqt-seed-5m ; https://thequantuminsider.com/2026/04/13/australian-quantum-sensing-company-deteqt-closes-5-million-aud-seed-round/ |
 | Deteqt | amount | USD 5M | https://nexi.fund/quantum-navigation-gps-denied-2026/ |
 | Dirac Labs | stage | pre-seed | https://daily.dev/posts/dirac-labs-raises-1-8m-for-quantum-navigation-sensors-xf1pmmj8b |
 | Dirac Labs | stage | seed | https://newmarketpitch.com/blogs/news/quantum-sensing-funding-trends |

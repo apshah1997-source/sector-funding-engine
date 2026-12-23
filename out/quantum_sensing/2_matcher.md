@@ -11,6 +11,7 @@
 | Q-CTRL | 4 | 2 | 0 | L3, L5 | none yet |  |
 | Infleqtion | 4 | 2 | 0 | L3, L5 | none yet |  |
 | QDiaM Technologies | 1 | 0 | 5 | - | none yet |  |
+| GDQ Labs | 1 | 0 | 5 | - | none yet |  |
 
 ### QuBeats
 
@@ -88,4 +89,15 @@
 | L4: Team shows it can raise money and win customers for unproven technology | can't tell | Says one microscope is in use at an unnamed diamond manufacturer; no funding mentioned | https://qdiamtech.com/ |
 | L5: Early entry. The one confirmed example is leading a seed round | can't tell | No priced round found | https://qdiamtech.com/ |
 | L6: Very large result if it works | can't tell | Steel sensor is still at laboratory stage | https://qdiamtech.com/ |
+
+### GDQ Labs
+
+| Point | Mark | Why | Source |
+|---|---|---|---|
+| L1: Unique advantage in serving global demand | can't tell | Says it needs no shielding or helium, unlike older heart scanners; no head-to-head test found | https://www.gdqlabs.com/blog-detail-3.html |
+| L2: In a hard-technology area the firm has named (quantum is one) | fits | Quantum is one of the named areas | https://www.theoffline.network/transcripts/hbits-onnivation-lightspeed |
+| L3: Built in India for the world | can't tell | Built in India; no export plan found | https://www.gdqlabs.com/ |
+| L4: Team shows it can raise money and win customers for unproven technology | can't tell | Named for National Quantum Mission support; no customer or venture money found | https://productgrowth.in/insights/deeptech/national-quantum-mission-startup-support/ |
+| L5: Early entry. The one confirmed example is leading a seed round | can't tell | No priced round found | https://www.gdqlabs.com/ |
+| L6: Very large result if it works | can't tell | Clinical validation and regulatory clearance are still ahead | https://www.gdqlabs.com/blog-detail-3.html |
 
