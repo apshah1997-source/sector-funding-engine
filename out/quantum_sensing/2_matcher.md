@@ -10,6 +10,7 @@
 | QuPrayog | 1 | 0 | 5 | - | none yet |  |
 | Q-CTRL | 4 | 2 | 0 | L3, L5 | none yet |  |
 | Infleqtion | 4 | 2 | 0 | L3, L5 | none yet |  |
+| QDiaM Technologies | 1 | 0 | 5 | - | none yet |  |
 
 ### QuBeats
 
@@ -76,4 +77,15 @@
 | L4: Team shows it can raise money and win customers for unproven technology | fits | Raised venture money, listed, and sells to governments | https://investifyletter.substack.com/p/infleqtion-infq-a-breakdown-of-the |
 | L5: Early entry. The one confirmed example is leading a seed round | doesn't fit | Listed company | https://seedtable.com/companies/coldquanta-inc |
 | L6: Very large result if it works | fits | Listing raised more than $550M | https://investifyletter.substack.com/p/infleqtion-infq-a-breakdown-of-the |
+
+### QDiaM Technologies
+
+| Point | Mark | Why | Source |
+|---|---|---|---|
+| L1: Unique advantage in serving global demand | can't tell | No comparison with ordinary steel inspection given on the page read | https://qdiamtech.com/ |
+| L2: In a hard-technology area the firm has named (quantum is one) | fits | Quantum is one of the named areas | https://www.theoffline.network/transcripts/hbits-onnivation-lightspeed |
+| L3: Built in India for the world | can't tell | Built in India; no export evidence found | https://qdiamtech.com/ |
+| L4: Team shows it can raise money and win customers for unproven technology | can't tell | Says one microscope is in use at an unnamed diamond manufacturer; no funding mentioned | https://qdiamtech.com/ |
+| L5: Early entry. The one confirmed example is leading a seed round | can't tell | No priced round found | https://qdiamtech.com/ |
+| L6: Very large result if it works | can't tell | Steel sensor is still at laboratory stage | https://qdiamtech.com/ |
 

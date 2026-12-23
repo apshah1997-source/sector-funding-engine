@@ -19,12 +19,16 @@
 | Magnetic navigation does not work at sea, where the Navy needs it | The best-known trial says over-water performance is not yet validated, and public ocean maps have limited coverage | weakens | https://arxiv.org/pdf/2504.08167 |
 | A better sensor is not the bottleneck | With a sensitive sensor and an accurate map, map error sets the floor. Sensor quality matters more for small, weak sensors | weakens | https://arxiv.org/html/2611.28416 |
 | Results do not hold outside the seller | A Honeywell and US Defense Innovation Unit flight reports an 89% gain, but only against radar mapping and visual cues, with no accuracy in metres | weakens | https://migflug.com/afterburner/diu-honeywell-magnav-gps-free-flight-test-2026/ |
+| Quantum navigation has never been shown to work at sea | LAB DEMO. It has, by gravity: 0.27 nautical miles typical error (DRMS) over about 9 hours in the Coral Sea, about 9 times better than the unaided inertial system | supports | https://arxiv.org/pdf/2608.25563 |
+| The sea result does not beat the right comparison | Untested. The paper used a navigation-grade inertial system, not a strategic-grade one, and did not navigate with an ordinary gravimeter on the same map. Every author is tied to the seller | not found | https://arxiv.org/pdf/2608.25563 |
+| Magnetic navigation, the kind the report leans on, fails over water | A drone maker says it worked over open water but publishes no accuracy, distance or comparison. This neither confirms nor breaks the point | not found | https://news.northropgrumman.com/autonomous-systems/northrop-grumman-lumberjack-quantum-enabled-flight-capabilities-advance-warfighter-missions |
+| A second maker confirms the sea result independently | A UK cold-atom system completed sea trials, but no accuracy figure was published | not found | https://smartmaritimenetwork.com/2026/01/05/quantum-navigation-sea-trials-conducted-in-the-uk/ |
 
 ## C3. Indian defence demand for quantum sensors from startups is real but is still development money, not volume buying.
 
 | What would prove it wrong | What was found | Effect | Source |
 |---|---|---|---|
-| A volume order for an Indian startup's sensor | None found. The live DRDO request pays for development | not found | https://sahyadristartups.com/apply-now/drdo-tdf-rfp-defence-projects/ |
+| A volume order for an Indian startup's sensor | Searched twice, the second time by name. None found. The live DRDO request pays for development | not found | https://sahyadristartups.com/apply-now/drdo-tdf-rfp-defence-projects/ |
 | Volume buying does exist | ISRO has a tender for up to 40 imported rubidium clocks. That is volume demand, but for mature imported clocks | weakens | https://swarajyamag.com/technology/navics-clock-crisis-and-the-indian-clocks-that-could-fix-it |
 | The two reported DRDO tenders are wrong | Two outlets report them. Neither names an official source or an exact value | weakens | https://www.indiandefensenews.in/2026/08/qubeats-secures-drdo-tenders-for.html |
 
@@ -34,6 +38,7 @@
 |---|---|---|---|
 | Exits are quick once investors come in | Infleqtion listed about 7.6 years after its first round with a published amount, against about 19 from founding | weakens | https://app.dealroom.co/companies/infleqtion |
 | Prices were poor | The Rydberg Technologies price is not disclosed, so investor returns cannot be judged | not found | https://infleqtion.com/newsroom/announcements/infleqtion-to-acquire-rydberg-technologies/ |
+| A faster or newer sale of a sensing company | Searched for December 2026 sales. Only the Rydberg Technologies deal, already recorded, was found | not found | https://infleqtion.com/newsroom/announcements/infleqtion-to-acquire-rydberg-technologies/ |
 
 ## C5. Indian parts and subsystem makers are worth tracking, but parts makers carry a real technology-change risk.
 
@@ -46,6 +51,7 @@
 | Parts makers sell only to research labs | PrenishQ's intended users are research labs and colleges. No buyer is named | weakens | https://techobserver.in/news/startups/indigenous-diode-laser-quantum-communication-india-318950/ |
 | State laboratories supply the parts themselves | The National Physical Laboratory handed five vapour cells to a DRDO laboratory in June 2026 | weakens | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273706 |
 | Buyers want complete systems, not subsystems | DRDO's live request is for a sensor to combine with acoustic guidance, which is a subsystem | supports | https://sahyadristartups.com/apply-now/drdo-tdf-rfp-defence-projects/ |
+| The infrared laser design performs worse, so blue lasers stay | The opposite. SIMULATION: a three-laser red and infrared design was more sensitive to weak signals than the usual two-laser design. Read as an abstract, which gives no margin | weakens | https://arxiv.org/abs/2603.24062 |
 
 ## C6. Quantum sensing is consistent with Lightspeed India's public statements.
 

@@ -4,7 +4,7 @@
 |---|---|---|---|
 | QuBeats | stage | seed | https://tracxn.com/d/companies/qubeats/__xyDBONlbW34MzjKSEpvjGGa18zAIgxrBHSvpNLVTQO0 |
 | QuBeats | stage | series A | https://tracxn.com/d/explore/quantum-computing-startups-in-india/__rhoBWcnKeW3iFJ-j009WIncqNuWufbYTP3NLuVy_haA |
-| QuBeats | date | 2026-04 | https://qubeats.com/us/funding-announcement |
+| QuBeats | date | 2026-04 | https://qubeats.com/us/funding-announcement ; https://analyticsindiamag.com/deep-tech/where-indias-deep-tech-money-went-in-2026 |
 | QuBeats | date | 2026-09 | https://app.dealroom.co/news/note/qubeats-raises-15m-to-build-quantum-sensors-for-gps-denied-navigation |
 | QuBeats | date | 2025-12 | https://tracxn.com/d/companies/qubeats/__xyDBONlbW34MzjKSEpvjGGa18zAIgxrBHSvpNLVTQO0 |
 | QuBeats | date | 2026-10 | https://tracxn.com/d/explore/quantum-computing-startups-in-india/__rhoBWcnKeW3iFJ-j009WIncqNuWufbYTP3NLuVy_haA |

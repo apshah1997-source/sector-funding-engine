@@ -26,3 +26,4 @@
 - **"Not published" was claimed too soon.** PrenishQ's specifications were on its own product pages, not in the news coverage. The same mistake was made with AugSense, whose own site names a Rydberg receiver as its quantum part. Company pages are now checked first.
 - **The settings reader changed `C1` to `c1`,** so nothing matched. Small tests passed; running the real data showed it. A test now runs the real data.
 - **The first stage map added 2018 rounds to 2026 rounds.** The map now starts from a date in the settings file.
+- **A published sea trial was missed.** The first unattended run found Q-CTRL's gravity-navigation trial at sea, which the earlier report had missed. The report has been corrected.

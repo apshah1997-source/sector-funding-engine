@@ -2,14 +2,14 @@
 
 | Stage | Rounds | Grants | Tenders | Papers | Launches, licences | Exits | Equity added up | Not added up |
 |---|---|---|---|---|---|---|---|---|
-| lab | 0 | 4 | 1 | 4 | 4 | 0 | - | - |
+| lab | 0 | 4 | 1 | 4 | 6 | 0 | - | - |
 | pre-seed | 0 | 0 | 1 | 0 | 1 | 0 | - | - |
 | seed | 4 | 0 | 2 | 0 | 1 | 0 | USD 9M | Deteqt: AUD 5M or USD 5M (conflict) |
 | series A | 3 | 0 | 0 | 0 | 0 | 0 | USD 21.9M | - |
-| series B | 4 | 0 | 0 | 1 | 0 | 0 | USD 123M | - |
+| series B | 4 | 0 | 0 | 2 | 0 | 0 | USD 123M | - |
 | series C+ | 2 | 0 | 0 | 0 | 0 | 0 | USD 390M | - |
 | exit or listed | 0 | 1 | 0 | 0 | 0 | 3 | - | - |
-| unclear | 1 | 0 | 0 | 0 | 0 | 0 | USD 12M | - |
+| unclear | 1 | 0 | 0 | 0 | 2 | 0 | USD 12M | - |
 
 Stage itself is in conflict, so not placed above: QuBeats (seed or series A; USD 15M, mixed), AugSense (pre-seed or seed; USD 0.5M, equity), Dirac Labs (pre-seed or seed; USD 1.8M, equity)
 
@@ -19,14 +19,14 @@ Rounds before 2025-01 or undated, left out: Q-CTRL series B (no date), Infleqtio
 
 | Stage | Rounds | Grants | Tenders | Papers | Launches, licences | Exits | Equity added up | Not added up |
 |---|---|---|---|---|---|---|---|---|
-| lab | 0 | 4 | 1 | 4 | 4 | 0 | - | - |
+| lab | 0 | 4 | 1 | 4 | 6 | 0 | - | - |
 | pre-seed | 0 | 0 | 1 | 0 | 1 | 0 | - | - |
 | seed | 4 | 0 | 2 | 0 | 1 | 0 | USD 9M | Deteqt: AUD 5M or USD 5M (conflict) |
 | series A | 2 | 0 | 0 | 0 | 0 | 0 | USD 21.9M | - |
-| series B | 2 | 0 | 0 | 1 | 0 | 0 | USD 38M | - |
+| series B | 2 | 0 | 0 | 2 | 0 | 0 | USD 38M | - |
 | series C+ | 2 | 0 | 0 | 0 | 0 | 0 | USD 390M | - |
 | exit or listed | 0 | 1 | 0 | 0 | 0 | 3 | - | - |
-| unclear | 1 | 0 | 0 | 0 | 0 | 0 | USD 12M | - |
+| unclear | 1 | 0 | 0 | 0 | 2 | 0 | USD 12M | - |
 
 Stage itself is in conflict, so not placed above: QuBeats (seed or series A; USD 15M, mixed), AugSense (pre-seed or seed; USD 0.5M, equity), Dirac Labs (pre-seed or seed; USD 1.8M, equity)
 
@@ -36,14 +36,14 @@ Rounds before 2025-01 or undated, left out: Q-CTRL series B (no date), Infleqtio
 
 | Stage | Rounds | Grants | Tenders | Papers | Launches, licences | Exits | Equity added up | Not added up |
 |---|---|---|---|---|---|---|---|---|
-| lab | 0 | 4 | 1 | 4 | 4 | 0 | - | - |
+| lab | 0 | 4 | 1 | 4 | 6 | 0 | - | - |
 | pre-seed | 0 | 0 | 1 | 0 | 1 | 0 | - | - |
 | seed | 4 | 0 | 2 | 0 | 1 | 0 | USD 9M | Deteqt: AUD 5M or USD 5M (conflict) |
 | series A | 2 | 0 | 0 | 0 | 0 | 0 | USD 21.9M | - |
 | series B | 2 | 0 | 0 | 0 | 0 | 0 | USD 38M | - |
 | series C+ | 1 | 0 | 0 | 0 | 0 | 0 | USD 100M | - |
 | exit or listed | 0 | 1 | 0 | 0 | 0 | 3 | - | - |
-| unclear | 1 | 0 | 0 | 0 | 0 | 0 | USD 12M | - |
+| unclear | 1 | 0 | 0 | 0 | 2 | 0 | USD 12M | - |
 
 Stage itself is in conflict, so not placed above: QuBeats (seed or series A; USD 15M, mixed), AugSense (pre-seed or seed; USD 0.5M, equity), Dirac Labs (pre-seed or seed; USD 1.8M, equity)
 
