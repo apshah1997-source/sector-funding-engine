@@ -19,7 +19,8 @@ STAGES = ["lab", "pre-seed", "seed", "series A", "series B", "series C+", "exit 
 TYPES = {"round", "grant", "tender", "paper", "trial", "acquisition", "listing", "launch", "licence"}
 MATURITY = {"lab demo", "product", "deployed", "unclear"}
 LEVELS = {"system", "subsystem", "component", "material", "unclear"}
-COVERS = {"equity", "grant", "contract", "mixed", ""}
+COVERS = {"equity", "grant", "contract", "debt", "mixed", ""}
+NOT_ADDED = {"mixed": "equity and grant mixed", "debt": "loan or convertible note", "": "kind of money not stated"}
 MARKS = ["fits", "doesn't fit", "can't tell"]
 VERDICTS = {"chase", "watch", "ignore"}
 COMPARE = ["stage", "date", "amount", "maturity"]   # fields checked for conflicts
@@ -167,8 +168,9 @@ def possible_duplicates(events):
                 out.append((a["event_id"], b["event_id"]))
     return out
 
-def stage_map(events, since=""):
-    """Rounds before `since`, or without a date, are left out of the map and named underneath."""
+def stage_map(events, since="", also_computing=""):
+    """Rounds before `since`, or without a date, are left out of the map and named underneath.
+    Companies that also do computing are counted in full and named underneath."""
     left_out = [e for e in events if e["event_type"] == "round" and max(e["date"].split(" | ")) < (since or "0")]
     skip = {e["event_id"] for e in left_out}
     events = [e for e in events if e["event_id"] not in skip]
@@ -185,7 +187,7 @@ def stage_map(events, since=""):
             elif e["amount"] and e["amount_covers"] == "equity":
                 totals[e["currency"]] += float(e["amount"])
             elif e["amount"]:
-                aside.append(f"{e['company']}: {money(e['amount'], e['currency'])} (equity and grant mixed)")
+                aside.append(f"{e['company']}: {money(e['amount'], e['currency'])} ({NOT_ADDED.get(e['amount_covers'], e['amount_covers'])})")
         rows.append([s, n("round"), n("grant"), n("tender"), n("paper"), n("trial"), n("launch", "licence"), n("acquisition", "listing"),
                      "; ".join(money(v, c) for c, v in totals.items()) or "-", "; ".join(aside) or "-"])
     clash = [f"{e['company']} ({e['stage'].replace(' | ', ' or ')}; {e['amount'].replace(' | ', ' or ') if 'amount' in e['conflicts'] else money(e['amount'], e['currency'])}, {e['amount_covers']})"
@@ -196,6 +198,10 @@ def stage_map(events, since=""):
     if left_out:
         text += f"\nRounds before {since} or undated, left out: " + ", ".join(
             f"{e['company']} {e['stage']} ({e['date'] or 'no date'})" for e in left_out) + "\n"
+    present = {e["company"] for e in events if e["event_type"] in ("round", "listing")}
+    both = [n.strip() for n in also_computing.split(";") if n.strip() in present]
+    if both:
+        text += "\nAlso do computing, counted in full; the sensing share is not known: " + ", ".join(both) + "\n"
     return text
 
 def years(start, end):
@@ -215,12 +221,12 @@ def exits_table(rows):
 
 
 # ---------- 2. matcher ----------
-def stage_maps(events, since, without):
+def stage_maps(events, since, without, also_computing=""):
     """The full map, then the same map with named companies taken out, to show how much rests on them."""
-    text = stage_map(events, since)
+    text = stage_map(events, since, also_computing)
     for names in filter(None, (w.strip() for w in without.split(";"))):
         drop = {n.strip() for n in names.split(",")}
-        text += f"\n## Without {names}\n\n" + stage_map([e for e in events if e["company"] not in drop], since)
+        text += f"\n## Without {names}\n\n" + stage_map([e for e in events if e["company"] not in drop], since, also_computing)
     return text
 
 def match_table(rows, theses, verdicts):
@@ -285,7 +291,8 @@ def run(sector, private=None):
     events, conflicts, rejected, repeats = clean_events(raw, cfg["use_cases"])
     write_csv(out / "events_clean.csv", events, list(raw[0]) + ["conflicts", "source_count"])
     write_csv(out / "rejected.csv", rejected, list(raw[0]) + ["rejected_because"])
-    save("1_stage_map.md", "# Stage map\n\n" + stage_maps(events, cfg["sector"].get("map_rounds_from", ""), cfg["sector"].get("show_without", "")))
+    save("1_stage_map.md", "# Stage map\n\n" + stage_maps(events, cfg["sector"].get("map_rounds_from", ""), cfg["sector"].get("show_without", ""),
+                                                            cfg["sector"].get("also_computing", "")))
     save("1_conflicts.md", "# Conflicts: every value kept, none chosen\n\n" + table(
         ["Company", "Field", "Value", "Reported by"],
         [[c["company"], c["field"], v, " ; ".join(u)] for c in conflicts for v, u in c["values"].items()]))

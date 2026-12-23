@@ -1,6 +1,6 @@
 # Challenger
 
-## C1. Most 2026 money went to two companies, Q-CTRL and CQMTEK. Without them there is no strong late-stage build-up.
+## C1. Most 2026 private-round money in the dataset went to Q-CTRL and CQMTEK. Infleqtion's listing raised more than either. All but CQMTEK also do computing, so the sensing share is unknown.
 
 | What would prove it wrong | What was found | Effect | Source or search |
 |---|---|---|---|
@@ -11,7 +11,7 @@
 | A bigger 2026 money event is left out | Infleqtion raised more than $550M when it listed in February 2026, more than all 19 private rounds in the dataset ($473M+). The dataset covers private rounds only. Infleqtion also does computing, but so does Q-CTRL, which is counted | weakens | https://investifyletter.substack.com/p/infleqtion-infq-a-breakdown-of-the |
 | A third company raised a large private sum | Monarch Quantum: $55M in April and a $40M note in December. Counting all of it, the two companies fall from about 79% to about 66%, still most. How much is for sensing is not published | weakens | https://www.teahose.com/guides/quantum-sensing-companies |
 
-## C2. GPS-free navigation comes first, timing second. The order rests on Indian demand, not on money raised.
+## C2. GPS-free navigation comes first. Timing has the clearer need and radio sensing has more defence development money awarded or on offer, so second place is open. The order rests on Indian demand, not on money raised.
 
 | What would prove it wrong | What was found | Effect | Source or search |
 |---|---|---|---|
@@ -25,7 +25,7 @@
 | The sea result does not beat the right comparison | Untested. The paper used a navigation-grade inertial system, not a strategic-grade one, and did not navigate with an ordinary gravimeter on the same map. Every author is tied to the seller | not found | https://arxiv.org/pdf/2608.25563 |
 | Magnetic navigation, the kind the report leans on, fails over water | A drone maker says it worked over open water but publishes no accuracy, distance or comparison. This neither confirms nor breaks the point | not found | https://news.northropgrumman.com/autonomous-systems/northrop-grumman-lumberjack-quantum-enabled-flight-capabilities-advance-warfighter-missions |
 | A second maker confirms the sea result independently | A UK cold-atom system went to sea, but its own paper says the complete navigation system could not be tested. No position accuracy was given | not found | https://strathprints.strath.ac.uk/96929/1/Webber-Date-etal-2026-A-quantum-classical-cold-atom-system-for-inertial-navigation.pdf |
-| Another use case has more Indian demand than timing | Radio sensing does, on the entries held: a Navy radar challenge at INR 25 crore, a reported DRDO tender and an iDEX agreement. No Indian order for a startup clock was found. The radar entry rests on one news site and uses different technology from atomic radio receivers | weakens | https://idrw.org/indian-navy-launches-sovereign-quantum-radar-project-to-counter-future-stealth-aircraft/ |
+| Another use case has more Indian demand than timing | Radio sensing does, on the entries held: a Navy radar challenge worth up to INR 25 crore (closed, result awaited), a reported DRDO tender and an iDEX agreement. No Indian order for a startup clock was found. The INR 25 crore is a maximum, not an award, and quantum radar is not the same technology as Rydberg receivers | weakens | https://idrw.org/indian-navy-launches-sovereign-quantum-radar-project-to-counter-future-stealth-aircraft/ |
 | Timing is not being bought in quantity anywhere | It is, in the US: DARPA ordered 25 portable optical clocks for $28M, with an option for 100 more. One secondary source | weakens | https://www.teahose.com/guides/quantum-sensing-companies |
 | An Indian public body is buying quantum gravimeters for minerals | No tender or order found. Results were ordinary gravity-magnetic survey tenders | not found | Searched: Geological Survey of India OR MECL OR ONGC tender purchase quantum gravimeter cold atom |
 
@@ -38,7 +38,7 @@
 | The two reported DRDO tenders are wrong | Two outlets report them. Neither names an official source or an exact value | weakens | https://www.indiandefensenews.in/2026/08/qubeats-secures-drdo-tenders-for.html |
 | Indian forces are already buying quantum sensors in quantity | One site says the Army and Navy are buying them, but names no supplier, quantity, value or date | not found | https://airpowerasia.com/2026/12/14/ai-quantum-sensors-and-atomic-deeptech-how-indias-unfolding-technology-revolution-supports-defence-self-reliance-and-gears-up-for-future-wars/ ; Searched: India armed forces procurement order quantum sensors units delivered startup atomic clock purchase order 2026 |
 
-## C4. Buyers of quantum sensing companies exist, but exits are slow from founding.
+## C4. Buyers of quantum sensing companies exist, including instrument makers. Four of the five exits found took about seven years or more from founding. No acquisition price was found.
 
 | What would prove it wrong | What was found | Effect | Source or search |
 |---|---|---|---|

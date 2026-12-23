@@ -49,6 +49,29 @@ class StageMap(unittest.TestCase):
         self.assertIn("mixed", seed)
         self.assertIn("conflict", seed)
 
+class MoneyKinds(unittest.TestCase):
+    def seed(self, **k):
+        events, _, rejected, _ = e.clean_events([row(), row(event_id="y", company="B", amount="5000000", **k)])
+        self.assertEqual(rejected, [])
+        return [l for l in e.stage_map(events).splitlines() if l.startswith("| seed")][0]
+    def test_debt_is_accepted_labelled_and_not_added(self):
+        line = self.seed(amount_covers="debt")
+        self.assertIn("| USD 1M |", line)
+        self.assertIn("B: USD 5M (loan or convertible note)", line)
+    def test_blank_kind_is_not_called_mixed(self):
+        line = self.seed(amount_covers="")
+        self.assertIn("| USD 1M |", line)
+        self.assertIn("kind of money not stated", line)
+        self.assertNotIn("mixed", line)
+
+class AlsoComputing(unittest.TestCase):
+    def test_counted_in_full_and_labelled(self):
+        events = e.clean_events([row(), row(event_id="y", company="Both", amount="5000000")])[0]
+        text = e.stage_maps(events, "", "", "Both; Absent")
+        self.assertIn("USD 6M", text)
+        self.assertIn("the sensing share is not known: Both", text)
+        self.assertNotIn("Absent", text)
+
 class Years(unittest.TestCase):
     def test_years(self):
         self.assertEqual(e.years("2018-07", "2026-02"), "7.6")

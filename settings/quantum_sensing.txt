@@ -4,8 +4,9 @@ name = Quantum sensing
 approved_to_run = yes
 map_rounds_from = 2025-01
 show_without = CQMTEK; CQMTEK, Q-CTRL
+also_computing = Q-CTRL; Infleqtion; Monarch Quantum; NVision Imaging
 theses = lightspeed_india
-definition = Sensors, clocks and receivers whose working signal comes from controlled quantum states, plus the parts made for them. Computing-only and communication-only companies are out.
+definition = Sensors, clocks and receivers whose working signal comes from controlled quantum states, plus the parts made for them. Computing-only and communication-only companies are out. Companies that do both computing and sensing are counted in full and labelled.
 
 [use_cases]
 navigation = Position without satellites, on aircraft, ships or drones
@@ -18,15 +19,16 @@ parts = Lasers, vapour cells, diamond and detectors used inside the above
 
 [search_terms]
 rounds = quantum sensing raises seed OR series A OR series B
-india = QuBeats, Nostradamus Technologies, AugSense, PrenishQ, QuPrayog, National Quantum Mission sensing startups
+india = QuBeats, Nostradamus Technologies, AugSense, PrenishQ, QuPrayog, GDQ Labs, QDiaM Technologies, National Quantum Mission sensing startups
 tenders = DRDO TDF quantum sensor, iDEX ADITI quantum, Indian Navy quantum
 papers = magnetic navigation flight trial, gravity navigation, quantum gravimeter, sea trial, portable atomic clock, Rydberg receiver
+exploration = Atomionics, quantum gravimeter mineral exploration
 exits = acquires quantum sensing company
 
 [conclusions]
-C1 = Most 2026 money went to two companies, Q-CTRL and CQMTEK. Without them there is no strong late-stage build-up.
-C2 = GPS-free navigation comes first, timing second. The order rests on Indian demand, not on money raised.
+C1 = Most 2026 private-round money in the dataset went to Q-CTRL and CQMTEK. Infleqtion's listing raised more than either. All but CQMTEK also do computing, so the sensing share is unknown.
+C2 = GPS-free navigation comes first. Timing has the clearer need and radio sensing has more defence development money awarded or on offer, so second place is open. The order rests on Indian demand, not on money raised.
 C3 = Indian defence demand for quantum sensors from startups is real but is still development money, not volume buying.
-C4 = Buyers of quantum sensing companies exist, but exits are slow from founding.
+C4 = Buyers of quantum sensing companies exist, including instrument makers. Four of the five exits found took about seven years or more from founding. No acquisition price was found.
 C5 = Indian parts and subsystem makers are worth tracking, but parts makers carry a real technology-change risk.
 C6 = Quantum sensing is consistent with Lightspeed India's public statements.

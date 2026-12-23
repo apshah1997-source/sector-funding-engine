@@ -75,7 +75,7 @@ For every useful result:
    - Same event as an existing row: reuse its `event_id`.
    - Sources disagree: enter both. Never choose.
    - Not sure it is the same event: use a new id and say so in the note.
-   - Money that mixes equity and grant: mark it `mixed`.
+   - Money that mixes equity and grant: mark it `mixed`. A loan or convertible note: mark it `debt`.
    - A test outside the laboratory is a `trial`. Date it by the trial, and start the note with "Published" and the publication date. Leave the date blank if no source gives it.
    - An established company that is not raising money has the stage `not raising`.
 3. Label each item `lab demo`, `product`, `deployed` or `unclear`, and `system`, `subsystem`, `component` or `material`, using the definitions in the rules.

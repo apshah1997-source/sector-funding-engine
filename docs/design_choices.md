@@ -8,6 +8,8 @@
 | **Conflicts are kept, not settled** | Picking one hides doubt | Some money is left out of the totals and shown beside them |
 | **No currency conversion** | Any chosen rate or date would be one more unsourced number | Totals are per currency |
 | **Mixed equity and grant money is never added to equity** | QuBeats' $15M includes a grant. Adding both would count it twice | The seed total looks smaller than the headlines |
+| **Loans and convertible notes have their own label, `debt`** | They were being shown as mixed equity and grant money, which was wrong | One more label to choose. Only equity is added up |
+| **Companies that also do computing are counted in full and named** | Leaving some out and not others was uneven, and none publishes the split | Sensing totals are overstated by an unknown amount |
 | **Counts, not a weighted score** | A score of 72 would hide which points are unknown | No single ranking. The "can't tell" column has to be read |
 | **"Must-pass" points are shown separately** | A company in the wrong country or stage is out, however many other points fit | Which points count is a judgement. They can be changed in the thesis file |
 | **"Deployed" needs more than the seller's word** | Sellers use the word loosely | Some truly deployed items may be labelled product |
