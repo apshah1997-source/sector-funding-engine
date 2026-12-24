@@ -5,7 +5,7 @@
 | Company | Fits | Doesn't fit | Can't tell | Must-pass points failed | Saved verdict |  |
 |---|---|---|---|---|---|---|
 | QuBeats | 3 | 0 | 3 | - | ignore |  |
-| AugSense | 2 | 0 | 4 | - | watch |  |
+| AugSense | 2 | 0 | 4 | - | chase |  |
 | PrenishQ | 2 | 0 | 4 | - | chase |  |
 | QuPrayog | 1 | 0 | 5 | - | none yet |  |
 | Q-CTRL | 4 | 2 | 0 | L3, L5 | none yet |  |

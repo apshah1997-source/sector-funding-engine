@@ -102,16 +102,17 @@ Four of the five took about seven years or more from founding. No price was foun
 
 ### Saved verdicts and report suggestions
 
-Verdicts are the owner's decisions, saved on 23 December 2026. Suggestions are this report's own reading. Both are kept, including where they differ.
+Verdicts are the owner's decisions, saved on 23 December 2026. AugSense's was changed from watch to chase on 24 December 2026. Suggestions are this report's own reading. Both are kept, including where they differ.
 
 | Company | Saved verdict | Report suggestion | Same? | Reason saved with the verdict |
 |---|---|---|---|---|
 | **QuBeats** | **Ignore** | Chase | **No** | Already raised about $15M and may have done a Series A; earlier entry is preferred. Revisit if an independent sea trial is published |
 | **PrenishQ** | **Chase** | Watch | **No** | Working laser, a co-founder with a cold-atom physics background and National Quantum Mission support, in a field that relies on imports. Main risk: newer sensors may not need a blue laser |
-| **AugSense** | **Watch** | Watch | Yes | Relevant industrial investor and an iDEX agreement. Would change on a published test result |
+| **AugSense** | **Chase** | Watch | **No** | Early entry into atomic radio receivers, with an Air Force development agreement and a defence-linked investor. Needs a published side-by-side test |
 
 - **QuBeats:** the two differ on timing, not evidence. The suggestion weighs strength of evidence. The verdict weighs how early the entry is. Its revisit condition means a trial of QuBeats' own system, so Q-CTRL's sea trial does not meet it.
 - **PrenishQ:** the suggestion waits for a buyer or an independent test. The verdict rests on the working laser, technical background, public support and import reliance.
+- **AugSense:** the suggestion waits for a published test result. The verdict rests on early entry, the Air Force agreement and the investor. Both see the same gap: no side-by-side test has been published.
 
 The full wording is in `verdicts/verdicts.csv`. QuPrayog, QDiaM Technologies and GDQ Labs have no saved verdict.
 

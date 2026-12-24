@@ -1,5 +1,7 @@
 # Sector funding engine
 
+Designed by Atharva Shah, built with Claude
+
 A small, checkable way to answer three questions about a hard-technology sector:
 
 1. **Tracker:** where is money building up, from lab to late stage, and where does it stop?
